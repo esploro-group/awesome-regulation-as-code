@@ -36,6 +36,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 - [Blawx](https://github.com/Lexpedite/blawx) - Web-based visual tool for encoding rules as code and getting explained answers from them.
 - [Catala](https://github.com/CatalaLang/catala) - Programming language for literate, line-by-line translation of legislative text into executable code, used for tax and benefits law.
+- [Catala book](https://book.catala-lang.org/) - Official book for the Catala language, covering the user guide, reference guide and literate programming workflow.
 - [Catala examples](https://github.com/CatalaLang/catala-examples) - Collection of Catala programs, including French benefit computations and sections of the US Internal Revenue Code.
 - [L4 logic program](https://github.com/smucclaw/l4-lp) - Semantics, rule engine and in-browser IDE for L4, a domain-specific language for legal and business rules.
 - [Logical English 2](https://github.com/LogicalContractsOrg/LogicalEnglish2) - Language for writing rules, contracts and regulations in structured English that a computer can run and explain.
