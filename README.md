@@ -79,6 +79,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [GovInfo API](https://github.com/usgpo/api) - US Government Publishing Office API documentation for GovInfo content, including the Code of Federal Regulations.
 - [legislation.gov.uk API](https://www.legislation.gov.uk/developer) - Developer documentation for UK legislation as XML, Akoma Ntoso and linked data, including the Financial Services and Markets Act.
 - [Lex](https://github.com/i-dot-ai/lex) - Experimental UK legislation API with semantic search and Model Context Protocol access, from the UK government's i.AI team.
+- [regllm](https://github.com/esploro-group/regllm) - Command-line tool that reads regulation from eCFR, EUR-Lex, legislation.gov.uk, other official sources or local files and turns it into fine-tuning and test data for language models, each record citing its provision and a hash of the source text (maintained by the list authors).
 
 ## Regulatory reporting standards and programmes
 
