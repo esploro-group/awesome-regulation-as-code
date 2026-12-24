@@ -26,7 +26,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Common Domain Model](https://github.com/finos/common-domain-model) - FINOS open standard model of financial products, trades and their lifecycle events, distributed as code in several languages.
 - [FINOS Open RegTech SIG](https://github.com/finos/open-regtech-sig) - FINOS special interest group for open source approaches to regulatory and compliance problems in financial services.
 - [ISDA Common Domain Model](https://www.isda.org/isda-solutions-infohub/cdm/) - ISDA information hub for the CDM, the derivatives industry's machine-readable representation of trade events and processes.
-- [ISDA Digital Regulatory Reporting](https://www.isda.org/isda-digital-regulatory-reporting/) - Industry programme that encodes derivatives trade reporting rules (for example CFTC, EMIR and ASIC) as executable code built on the CDM.
+- [ISDA Digital Regulatory Reporting](https://www.isda.org/isda-solutions-infohub/isda-digital-regulatory-reporting/) - Industry programme that encodes derivatives trade reporting rules (for example CFTC, EMIR and ASIC) as executable code built on the CDM.
 - [Morphir](https://github.com/finos/morphir) - FINOS project for representing business logic, including regulatory calculations, as a shared intermediate representation that can be generated into several languages.
 - [Morphir examples](https://github.com/finos/morphir-examples) - Example Morphir models, including a sample of the Liquidity Coverage Ratio regulatory calculation.
 - [Open Reg Tech US LCR](https://github.com/finos/open-reg-tech-us-lcr) - FINOS implementation of the US Liquidity Coverage Ratio rule (12 CFR Part 249) as executable Morphir/Elm code with tests.
@@ -54,15 +54,15 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Formal verification
 
-- [carveout](https://github.com/esploro-group/carveout) - Fail-closed regulation checks over hash-pinned provisions, with decisions checked by the Lean 4 kernel (maintained by the list authors).
+- [carveout](https://github.com/esploro-group/carveout) - Rule checker that answers compliant, violation, escalate or not applicable for a proposed financial action, citing the verbatim provision behind each finding, with decisions optionally checked by the Lean 4 kernel (maintained by the list authors).
 - [Catala formalization](https://github.com/CatalaLang/catala-formalization) - Rocq mechanised proofs about the small-step semantics underlying the Catala language.
 - [Lean 4](https://lean-lang.org/) - Functional programming language and interactive theorem prover that can be used to state rules formally and check proofs about them.
-- [lexcore](https://github.com/esploro-group/lexcore) - Financial regulation provisions formalised in Lean 4, each pinned to its verbatim source text by sha256 (maintained by the list authors).
+- [lexcore](https://github.com/esploro-group/lexcore) - Library of financial regulation provisions pinned to their verbatim official text by sha256 and checked weekly for changes, with some rules formalised in Lean 4 (maintained by the list authors).
 - [Rocq](https://rocq-prover.org/) - Interactive theorem prover (formerly Coq), used among other things for mechanised proofs about the Catala language.
 
 ## Legal document standards
 
-- [Akoma Ntoso](http://www.akomantoso.org/) - XML vocabulary for parliamentary, legislative and judicial documents, standardised at OASIS as LegalDocML.
+- [Akoma Ntoso](https://www.akomantoso.org/) - XML vocabulary for parliamentary, legislative and judicial documents, standardised at OASIS as LegalDocML.
 - [Akoma Ntoso schema repository](https://github.com/oasis-open/legaldocml-akomantoso) - OASIS repository of Akoma Ntoso schema files, examples and documentation.
 - [Akoma Ntoso vocabulary specification](https://docs.oasis-open.org/legaldocml/akn-core/v1.0/akn-core-v1.0-part1-vocabulary.html) - OASIS specification of the Akoma Ntoso version 1.0 core vocabulary.
 - [Bluebell](https://github.com/laws-africa/bluebell) - Parser that converts structured plain text into Akoma Ntoso 3 documents.
@@ -80,17 +80,17 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [GovInfo API](https://github.com/usgpo/api) - US Government Publishing Office API documentation for GovInfo content, including the Code of Federal Regulations.
 - [legislation.gov.uk API](https://www.legislation.gov.uk/developer) - Developer documentation for UK legislation as XML, Akoma Ntoso and linked data, including the Financial Services and Markets Act.
 - [Lex](https://github.com/i-dot-ai/lex) - Experimental UK legislation API with semantic search and Model Context Protocol access, from the UK government's i.AI team.
-- [regllm](https://github.com/esploro-group/regllm) - Command-line tool that reads regulation from eCFR, EUR-Lex, legislation.gov.uk, other official sources or local files and turns it into fine-tuning and test data for language models, each record citing its provision and a hash of the source text (maintained by the list authors).
+- [regllm](https://github.com/esploro-group/regllm) - Command-line tool that reads regulation from eCFR, EUR-Lex, legislation.gov.uk, other official sources or local files and turns it into fine-tuning and test data for language models, each record citing its provision and a hash of the source text, and writes a grader that scores model answers the same way on every fine-tuning service (maintained by the list authors).
 
 ## Regulatory reporting standards and programmes
 
 - [Bank of England Transforming Data Collection](https://www.bankofengland.co.uk/prudential-regulation/transforming-data-collection) - Bank of England programme page for joint work with the FCA on modernising regulatory data collection.
-- [EBA DPM data dictionary](https://www.eba.europa.eu/risk-and-data-analysis/reporting-frameworks/dpm-data-dictionary) - European Banking Authority Data Point Model dictionary that defines the data points in EU supervisory reporting.
-- [EBA reporting framework 4.0](https://www.eba.europa.eu/risk-and-data-analysis/reporting-frameworks/reporting-framework-40) - EBA release page for a supervisory reporting framework, including DPM, XBRL taxonomy and validation rules.
+- [EBA DPM data dictionary](https://www.eba.europa.eu/risk-and-data-analysis/reporting/dpm-data-dictionary) - European Banking Authority Data Point Model dictionary that defines the data points in EU supervisory reporting.
+- [EBA reporting framework 4.0](https://www.eba.europa.eu/risk-and-data-analysis/reporting/reporting-frameworks/reporting-framework-40) - EBA release page for a supervisory reporting framework, including DPM, XBRL taxonomy and validation rules.
 - [ECB Integrated Reporting Framework](https://www.ecb.europa.eu/stats/ecb_statistics/reporting/IReF/html/index.en.html) - European Central Bank project to integrate banks' statistical reporting into a single standardised framework.
 - [EIOPA DPM and XBRL](https://www.eiopa.europa.eu/tools-and-data/supervisory-reporting-dpm-and-xbrl_en) - Data Point Model and XBRL taxonomies for insurance and pension supervisory reporting in the EU.
 - [ESMA EMIR reporting](https://www.esma.europa.eu/data-reporting/emir-reporting) - ESMA page for derivatives reporting under EMIR, including validation rules and ISO 20022 XML schemas.
-- [ESMA European Single Electronic Format](https://www.esma.europa.eu/policy-activities/corporate-disclosure/european-single-electronic-format) - ESMA page for ESEF, the Inline XBRL format for listed companies' annual financial reports in the EU.
+- [ESMA European Single Electronic Format](https://www.esma.europa.eu/issuer-disclosure/electronic-reporting) - ESMA page for ESEF, the Inline XBRL format for listed companies' annual financial reports in the EU.
 - [ESMA MiFIR reporting](https://www.esma.europa.eu/data-reporting/mifir-reporting) - ESMA page for transaction and reference data reporting under MiFIR, including schemas and validation rules.
 - [FCA digital regulatory reporting](https://www.fca.org.uk/innovation/regtech/digital-regulatory-reporting) - FCA page on its pilots for turning reporting requirements into machine-readable and executable code.
 - [FCA Transforming Data Collection](https://www.fca.org.uk/firms/transforming-data-collection) - FCA page on the joint programme with the Bank of England to change how regulatory data is defined and collected.
